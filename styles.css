@@ -235,63 +235,6 @@ main {
   color: #64748b;
 }
 
-/* Roadmap Grid */
-.roadmap-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-
-.roadmap-card h3 {
-  margin: 0 0 12px;
-  font-size: 1.05rem;
-  color: #0f172a;
-}
-
-.roadmap-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.roadmap-list li {
-  padding: 8px 0;
-  border-top: 1px solid #f1f5f9;
-  font-size: 0.93rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 8px;
-}
-
-.roadmap-list li:first-child {
-  border-top: none;
-  padding-top: 0;
-}
-
-.status-tag {
-  font-size: 0.74rem;
-  font-weight: 700;
-  white-space: nowrap;
-  padding: 2px 8px;
-  border-radius: 999px;
-}
-
-.status-live {
-  background: #dcfce7;
-  color: #166534;
-}
-
-.status-soon {
-  background: #f1f5f9;
-  color: #64748b;
-}
-
-.status-review {
-  background: var(--warn-bg);
-  color: var(--warn-text);
-}
-
 /* Notice Card */
 .notice-card h3 {
   margin: 0 0 8px;
@@ -535,10 +478,6 @@ main {
     grid-template-columns: 1fr;
   }
 
-  .roadmap-grid {
-    grid-template-columns: 1fr;
-  }
-
   .card {
     padding: 18px;
   }
@@ -547,8 +486,45 @@ main {
     padding: 16px;
   }
 
+  .header-inner {
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .brand {
+    gap: 8px;
+    font-size: 0.95rem;
+  }
+
+  .brand img {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+  }
+
   .nav-links {
-    gap: 12px;
-    font-size: 0.86rem;
+    gap: 10px;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-meta {
+    padding: 22px 0 26px;
+  }
+
+  .hero-meta p {
+    font-size: 0.95rem;
+  }
+
+  main {
+    padding: 26px 0 48px;
+  }
+
+  .section-title {
+    font-size: 1.18rem;
   }
 }
