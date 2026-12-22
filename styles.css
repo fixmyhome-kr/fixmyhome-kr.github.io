@@ -275,6 +275,7 @@ main {
   border-bottom: 2px solid var(--surface-soft);
   color: #0f172a;
   letter-spacing: -0.015em;
+  word-break: keep-all;
 }
 
 .article-body h3 {
@@ -446,6 +447,7 @@ main {
   margin: 0 0 10px;
   padding: 0;
   font-size: 1.08rem;
+  word-break: keep-all;
 }
 
 .next-posts ul {
