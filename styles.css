@@ -214,6 +214,11 @@ main {
   color: #64748b;
 }
 
+.featured-body {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
 .featured-body h3 {
   margin: 0 0 8px;
   font-size: 1.2rem;
@@ -258,6 +263,11 @@ main {
 
 .article-header {
   margin-bottom: 24px;
+}
+
+.article-body {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 .article-header h1 {
